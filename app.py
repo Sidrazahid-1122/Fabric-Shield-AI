@@ -8,7 +8,7 @@ import pandas as pd
 
 # Project paths
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "runs" / "detect" / "runs" / "fabric_shield-2" / "weights" / "best.pt"
+MODEL_PATH = BASE_DIR / "best.pt"
 OUTPUT_DIR = BASE_DIR / "outputs"
 OUTPUT_DIR.mkdir(exist_ok=True)
 
